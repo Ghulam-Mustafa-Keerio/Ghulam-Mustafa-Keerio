@@ -1,23 +1,30 @@
-# Hi, I'm Ghulam Mustafa 👋
+<div align="center">
 
-**AI Engineer · BSc Data Science graduate (QUEST) · Pakistan**
+<img src="assets/hero.svg" width="100%" alt="Ghulam Mustafa, data science graduate open to work in Karachi">
 
-I build applied machine-learning workflows, Generative AI applications and Python backends.
+<a href="https://www.linkedin.com/in/ghulammustafakeerio">LinkedIn</a> &nbsp;•&nbsp;
+<a href="mailto:ghulammustafakeero@gmail.com">ghulammustafakeero@gmail.com</a> &nbsp;•&nbsp;
+<a href="https://portfolio-nine-bice-ytj7v9rkae.vercel.app">Portfolio</a>
 
-## Featured projects
+<br><br>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Autonomous AI Data Analyst](https://github.com/Ghulam-Mustafa-Keerio/ai-analyst-deploy) | Data profiling, model training and optional LLM reasoning | Python, FastAPI, Streamlit, scikit-learn |
-| [Sindhi School of AI Learning](https://github.com/Ghulam-Mustafa-Keerio/Sindhi-School-Of-AI-Learning) | AI tutor that teaches technology in Sindhi | React, TypeScript, Gemini |
-| [Fake News Detection](https://github.com/Ghulam-Mustafa-Keerio/Fake-News_Detection_System) | Text classification with explanations | Python, Flask, scikit-learn |
-| [Writing Assistant](https://github.com/Ghulam-Mustafa-Keerio/AI-Plagiarism-Paraphrase-Assistant) | Source lookup and academic paraphrasing | Node.js, Express, Gemini |
-| [Customer Segmentation](https://github.com/Ghulam-Mustafa-Keerio/Customer-Segmentation-Analysis) | Clustering analysis of customer data | Python, Jupyter |
+<img src="assets/terminal.svg" width="100%" alt="Education and experience">
 
-## Skills
+<img src="assets/skills.svg" width="100%" alt="Tech stack and skills">
 
-Python · PyTorch · TensorFlow · scikit-learn · Pandas · FastAPI · TypeScript · React · Next.js · Docker · SQL
+### Featured projects
 
-## Connect
+<p>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/ai-analyst-deploy"><img src="assets/card-data-analyst.svg" width="49%" alt="Autonomous AI Data Analyst"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/Sindhi-School-Of-AI-Learning"><img src="assets/card-sindhi-school.svg" width="49%" alt="Sindhi School of AI"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/Virtual-Friend-"><img src="assets/card-virtual-friend.svg" width="49%" alt="Sindhi Virtual Friend"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/Fake-News_Detection_System"><img src="assets/card-fake-news.svg" width="49%" alt="Fake News Detection"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/Speech-Emotion-Recognition-"><img src="assets/card-speech-emotion.svg" width="49%" alt="Speech Emotion Recognition"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/Customer-Segmentation-Analysis"><img src="assets/card-segmentation.svg" width="49%" alt="Customer Segmentation"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/AI-Plagiarism-Paraphrase-Assistant"><img src="assets/card-plagiarism.svg" width="49%" alt="Writing Assistant"></a>
+  <a href="https://github.com/Ghulam-Mustafa-Keerio/portfolio"><img src="assets/card-portfolio.svg" width="49%" alt="AI Portfolio"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/ghulammustafakeerio)
+<img src="assets/stats.svg" width="100%" alt="Live GitHub activity">
+
+</div>
