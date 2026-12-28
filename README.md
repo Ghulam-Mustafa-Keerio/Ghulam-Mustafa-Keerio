@@ -4,13 +4,22 @@
 
 <a href="https://www.linkedin.com/in/ghulammustafakeerio">LinkedIn</a> &nbsp;•&nbsp;
 <a href="mailto:ghulammustafakeero@gmail.com">ghulammustafakeero@gmail.com</a> &nbsp;•&nbsp;
-<a href="https://portfolio-nine-bice-ytj7v9rkae.vercel.app">Portfolio</a>
+<a href="https://portfolio-pink-delta-88.vercel.app">Portfolio</a>
 
 <br><br>
 
 <img src="assets/terminal.svg" width="100%" alt="Education and experience">
 
 <img src="assets/skills.svg" width="100%" alt="Tech stack and skills">
+
+### Live demos
+
+[Writing Assistant](https://writing-assistant-gm.vercel.app) &nbsp;•&nbsp;
+[Sindhi School of AI](https://sindhi-school-ai.vercel.app) &nbsp;•&nbsp;
+[Sindhi Virtual Friend](https://sindhi-virtual-friend.vercel.app) &nbsp;•&nbsp;
+[Fake News Detector](https://fake-news-detector-gm.vercel.app) &nbsp;•&nbsp;
+[AI Data Analyst API](https://ai-analyst-gm.vercel.app/docs) &nbsp;•&nbsp;
+[Portfolio](https://portfolio-pink-delta-88.vercel.app)
 
 ### Featured projects
 
